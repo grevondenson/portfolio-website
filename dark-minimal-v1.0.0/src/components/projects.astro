@@ -2,40 +2,29 @@
 
 interface Project {
   title: string;
-  image: string;
   link: string;
-  preview: string;
   status: string;
+  description: string;
 }
 
 const projects: Project[] = [
   {
-    title: "Project One",
-    image: "https://placehold.co/600x400/1a1a1a/ffffff?text=Project+One",
-    link: "https://github.com",
-    preview: "#!",
-    status: "Deployed",
+    title: "Distributed AI Evaluation Platform",
+    link: "https://github.com/grevondenson",
+    status: "Python · FastAPI · PostgreSQL · Redis",
+    description: "A distributed system for scalable AI evaluation and processing.",
   },
   {
-    title: "Project Two",
-    image: "https://placehold.co/600x400/1a1a1a/ffffff?text=Project+Two",
-    link: "https://github.com",
-    preview: "#!",
-    status: "On Development",
+    title: "Full-Stack SaaS Platform",
+    link: "https://github.com/grevondenson",
+    status: "Next.js · Node.js · PostgreSQL · Redis",
+    description: "A production-ready SaaS application with CI/CD deployment workflows.",
   },
   {
-    title: "Project Three",
-    image: "https://placehold.co/600x400/1a1a1a/ffffff?text=Project+Three",
-    link: "https://github.com",
-    preview: "#!",
-    status: "Contributor",
-  },
-  {
-    title: "Project Four",
-    image: "https://placehold.co/600x400/1a1a1a/ffffff?text=Project+Four",
-    link: "https://github.com",
-    preview: "#!",
-    status: "Deployed",
+    title: "Developer Productivity CLI Tool",
+    link: "https://github.com/grevondenson",
+    status: "Python · APIs · Automation",
+    description: "A Python automation tool for engineering workflows and deployments.",
   },
 ];
 ---
@@ -51,68 +40,20 @@ const projects: Project[] = [
     <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
       {
         projects.map((project) => (
-          <div class="group">
-            <a
-              href={project.preview}
-              target="_blank"
-              rel="noopener noreferrer"
-              class="block"
-            >
-              <div class="rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300 mb-4">
-                <img
-                  src={project.image}
-                  alt={project.title}
-                  class="w-full h-48 md:h-72 object-cover group-hover:scale-105 transition-transform duration-300"
-                />
-              </div>
-              <div class="flex items-center px-3">
-                <div class="flex-grow">
-                  <h4 class="text-2xl font-semibold">{project.title}</h4>
-                  <span class="py-1 text-sm text-[var(--white-icon)]">
-                    {project.status}
-                  </span>
-                </div>
-                <div class="flex gap-2 ml-auto">
-                  <a
-                    target="_blank"
-                    href={project.link}
-                    aria-label="GitHub"
-                    class="size-14 flex justify-center items-center text-[var(--white-icon)] hover:text-white transition duration-300 ease-in-out border border-1 border-[var(--white-icon-tr)] p-3 rounded-xl bg-[#1414149c] hover:bg-[var(--white-icon-tr)]"
-                  >
-                    <svg
-                      xmlns="http://www.w3.org/2000/svg"
-                      viewBox="0 0 24 24"
-                      fill="currentColor"
-                      class="size-7"
-                    >
-                      <path d="M24 12L18.3431 17.6569L16.9289 16.2426L21.1716 12L16.9289 7.75736L18.3431 6.34315L24 12ZM2.82843 12L7.07107 16.2426L5.65685 17.6569L0 12L5.65685 6.34315L7.07107 7.75736L2.82843 12ZM9.78845 21H7.66009L14.2116 3H16.3399L9.78845 21Z" />
-                    </svg>
-                  </a>
-                  <a
-                    target="_blank"
-                    href={project.preview}
-                    aria-label="Preview"
-                    class="size-14 flex justify-center items-center text-[var(--white-icon)] hover:text-white transition duration-300 ease-in-out border border-1 border-[var(--white-icon-tr)] p-3 rounded-xl bg-[#1414149c] hover:bg-[var(--white-icon-tr)]"
-                  >
-                    <svg
-                      xmlns="http://www.w3.org/2000/svg"
-                      viewBox="0 0 24 24"
-                      fill="currentColor"
-                      class="size-7"
-                    >
-                      <path d="M16.0037 9.41421L7.39712 18.0208L5.98291 16.6066L14.5895 8H7.00373V6H18.0037V17H16.0037V9.41421Z" />
-                    </svg>
-                  </a>
-                </div>
-              </div>
+          <article class="h-full rounded-2xl border border-[var(--white-icon-tr)] bg-[#1414149c] p-6 transition-transform duration-300 hover:-translate-y-1">
+            <p class="text-sm text-[var(--sec)] mb-3">{project.status}</p>
+            <h4 class="text-2xl font-semibold mb-3">{project.title}</h4>
+            <p class="text-[var(--white-icon)] leading-relaxed mb-6">{project.description}</p>
+            <a target="_blank" rel="noopener noreferrer" href={project.link} aria-label={`View ${project.title} on GitHub`} class="inline-flex items-center gap-2 text-[var(--white)] hover:text-[var(--sec)] transition-colors">
+              View GitHub profile <span aria-hidden="true">↗</span>
             </a>
-          </div>
+          </article>
         ))
       }
     </div>
     <a
       target="_blank"
-      href="https://github.com"
+      href="https://github.com/grevondenson"
       aria-label="GitHub"
       class="w-full flex items-center justify-center gap-2 mt-9 text-[var(--white-icon)] hover:text-white transition duration-300 ease-in-out border border-[var(--white-icon-tr)] p-3 rounded-full bg-[#1414149c] hover:bg-[var(--white-icon-tr)] hover:scale-105"
     >

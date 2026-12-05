@@ -6,8 +6,6 @@ import react from "@astrojs/react";
 
 // https://astro.build/config
 export default defineConfig({
-  site: "https://themewagon.github.io",
-  base: "/dark-minimal",
   integrations: [tailwind(), react()],
   vite: {
     resolve: {

@@ -1,0 +1,39 @@
+<div id="custom-cursor" aria-hidden="true"></div>
+<style>
+  #custom-cursor { display: none; }
+  @media (pointer: fine) and (prefers-reduced-motion: no-preference) {
+    body, a, button, input, textarea { cursor: none; }
+    #custom-cursor {
+      display: block;
+      position: fixed;
+      left: 0;
+      top: 0;
+      width: 18px;
+      height: 18px;
+      border: 1.5px solid var(--sec);
+      border-radius: 9999px;
+      pointer-events: none;
+      z-index: 9999;
+      transform: translate(-50%, -50%);
+      transition: width 160ms ease, height 160ms ease, background-color 160ms ease;
+    }
+    #custom-cursor.hovering {
+      width: 42px;
+      height: 42px;
+      background: rgba(165, 230, 90, 0.12);
+    }
+  }
+</style>
+<script is:inline>
+  const cursor = document.getElementById("custom-cursor");
+  if (cursor && window.matchMedia("(pointer: fine)").matches && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    window.addEventListener("pointermove", (event) => {
+      cursor.style.left = `${event.clientX}px`;
+      cursor.style.top = `${event.clientY}px`;
+    }, { passive: true });
+    document.querySelectorAll("a, button, input, textarea").forEach((element) => {
+      element.addEventListener("mouseenter", () => cursor.classList.add("hovering"));
+      element.addEventListener("mouseleave", () => cursor.classList.remove("hovering"));
+    });
+  }
+</script>

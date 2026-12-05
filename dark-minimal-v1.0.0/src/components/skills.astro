@@ -1,0 +1,21 @@
+<section id="skills" class="py-12 border-t border-[#ffffff10] text-[var(--white)]">
+  <div class="max-w-5xl mx-auto">
+    <p class="text-lg text-[var(--sec)] mb-2">Capabilities</p>
+    <h2 class="text-4xl md:text-5xl font-medium mb-8">Technical skills</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+      {[
+        ["Languages", "Python · JavaScript · TypeScript · Swift · SQL"],
+        ["Frontend", "React · Next.js · Tailwind CSS · Redux · HTML5 · CSS3"],
+        ["Backend", "FastAPI · Flask · Node.js · REST APIs · Microservices"],
+        ["Databases", "PostgreSQL · MySQL · MongoDB · Supabase · Redis"],
+        ["Cloud & DevOps", "AWS · GCP · Docker · Git · GitHub Actions · CI/CD"],
+        ["AI & ML", "LLM Evaluation · NLP · Prompt Engineering · AI Optimization"],
+      ].map(([title, items]) => (
+        <article class="rounded-2xl border border-[var(--white-icon-tr)] bg-[#1414149c] p-5">
+          <h3 class="text-xl font-semibold mb-3">{title}</h3>
+          <p class="text-[var(--white-icon)] leading-relaxed">{items}</p>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

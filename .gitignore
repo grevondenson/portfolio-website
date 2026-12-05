@@ -1,0 +1,8 @@
+# Dependencies and generated Astro state
+**/node_modules/
+**/.astro/
+
+# Local environment variables
+**/.env
+**/.env.*
+!**/.env.example
