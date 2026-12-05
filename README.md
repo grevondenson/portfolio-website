@@ -1,43 +1,55 @@
-# DarkMinimal - Free Tailwind CSS & Astro Portfolio Website Template
-#### Preview
+# Ayilo Elvis Esakho — Portfolio
 
- - [Demo](https://themewagon.github.io/dark-minimal/)
+Personal portfolio for Ayilo Elvis Esakho, a software engineer and AI systems
+specialist based in Nairobi, Kenya. The site presents professional experience,
+technical skills, selected projects, education, certifications, and contact
+links.
 
-#### Download
- - [Download from ThemeWagon](https://themewagon.com/themes/dark-minimal/)
+## Features
 
-## Getting Started
+- Responsive dark design built with Astro and Tailwind CSS
+- Accessible desktop cursor interaction, disabled for touch and reduced-motion preferences
+- Profile, skills, work experience, projects, education, certifications, and contact sections
+- GitHub profile and email contact links
 
-1. Clone Repository
-```
-git clone https://github.com/themewagon/dark-minimal.git
-```
-2. Install Dependencies
-```
-npm i
-```
-3. Run the development server:
+## Tech stack
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- Astro
+- React
+- Tailwind CSS
+- TypeScript
 
-## Author 
-```
-Design and code is completely written by Andres Hernandez and development team. 
+## Getting started
+
+Requirements: Node.js 20 or newer and pnpm 9 or newer. The application is in
+[`dark-minimal-v1.0.0/`](./dark-minimal-v1.0.0/).
+
+```sh
+cd dark-minimal-v1.0.0
+corepack pnpm install
+corepack pnpm dev
 ```
 
-## License
+Astro prints the local development URL after the server starts.
 
- - Design and Code is Copyright &copy; <a href="https://github.com/Gothsec" target="_blank">Andres Hernandez</a>
- - Licensed cover under [MIT]
- - Distributed by <a href="https://themewagon.com" target="_blank">ThemeWagon</a>
+## Commands
 
-# portfolio
-# portfolio
+Run these commands from `dark-minimal-v1.0.0/`:
+
+```sh
+corepack pnpm build    # Check the project and create a production build
+corepack pnpm preview  # Preview the production build locally
+```
+
+## Contact
+
+- GitHub: [grevondenson](https://github.com/grevondenson)
+- Email: [elvisayilo@gmail.com](mailto:elvisayilo@gmail.com)
+
+## Credits and license
+
+This portfolio is based on the DarkMinimal template. The original design and
+code are credited to [Andres Hernandez](https://github.com/Gothsec), and the
+template is distributed by [ThemeWagon](https://themewagon.com) under the MIT
+License. See [`dark-minimal-v1.0.0/LICENSE`](./dark-minimal-v1.0.0/LICENSE).
+# portfolio-website
