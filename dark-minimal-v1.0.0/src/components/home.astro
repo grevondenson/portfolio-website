@@ -1,21 +1,89 @@
+---
+import ParticleGlobe from "@/React/ParticleGlobe";
+---
+
 <section id="home" class="text-[var(--white)] min-h-[72vh] flex items-center">
-  <div class="max-w-5xl mx-auto w-full py-20 md:py-28">
-    <div class="grid lg:grid-cols-[1fr_280px] gap-12 items-center">
+  <div class="max-w-6xl mx-auto w-full py-16 md:py-24">
+    <div
+      class="grid lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] gap-8 lg:gap-10 items-center"
+    >
       <div class="space-y-6">
-        <p class="text-sm uppercase tracking-[0.3em] text-[var(--sec)]">Software Engineer · AI Systems Specialist</p>
-        <h1 class="text-5xl md:text-7xl font-medium leading-[0.95]">Ayilo Elvis<br />Esakho</h1>
-        <p class="max-w-2xl text-lg md:text-xl leading-relaxed text-[var(--white-icon)]">
-          I design and build scalable applications, distributed systems, and AI infrastructure with clean, reliable code.
+        <p class="text-sm uppercase tracking-[0.3em] text-[var(--sec)]">
+          Software Engineer · AI Systems Specialist
+        </p>
+        <h1 class="text-5xl md:text-7xl font-medium leading-[0.95]">
+          Ayilo Elvis<br />Esakho
+        </h1>
+        <p
+          class="max-w-2xl text-lg md:text-xl leading-relaxed text-[var(--white-icon)]"
+        >
+          I design and build scalable applications, distributed systems, and AI
+          infrastructure with clean, reliable code.
         </p>
         <div class="flex flex-wrap gap-3 pt-2">
-          <a href="#projects" class="rounded-full bg-[var(--sec)] px-6 py-3 font-medium text-[var(--background)] transition-transform hover:-translate-y-1">View projects</a>
-          <a href="mailto:elvisayilo@gmail.com" class="rounded-full border border-[var(--white-icon-tr)] px-6 py-3 text-[var(--white)] transition-colors hover:border-[var(--sec)]">Email me</a>
+          <a
+            href="#projects"
+            class="rounded-full bg-[var(--sec)] px-6 py-3 font-medium text-[var(--background)] transition-transform hover:-translate-y-1"
+            >View projects</a
+          >
+          <a
+            href="mailto:elvisayilo@gmail.com"
+            class="rounded-full border border-[var(--white-icon-tr)] px-6 py-3 text-[var(--white)] transition-colors hover:border-[var(--sec)]"
+            >Email me</a
+          >
         </div>
       </div>
-      <div class="relative mx-auto">
-        <div class="absolute -inset-3 rounded-full border border-[var(--sec)] opacity-30"></div>
-        <img src="https://avatars.githubusercontent.com/u/147991090?v=4" alt="Ayilo Elvis Esakho" width="280" height="280" class="relative aspect-square rounded-full object-cover border-4 border-[var(--surface)]" />
+      <div class="relative mx-auto w-full max-w-[32rem]">
+        <ParticleGlobe client:load />
+        <div
+          class="absolute bottom-[11%] right-[4%] z-10 rounded-full border border-[var(--sec)] bg-[var(--background)] p-1.5 shadow-[0_0_30px_rgba(165,230,90,0.18)]"
+        >
+          <img
+            src="https://avatars.githubusercontent.com/u/147991090?v=4"
+            alt="Ayilo Elvis Esakho"
+            width="280"
+            height="280"
+            class="aspect-square h-20 w-20 rounded-full border-2 border-[var(--surface)] object-cover sm:h-24 sm:w-24"
+          />
+        </div>
       </div>
     </div>
   </div>
 </section>
+
+<style is:global>
+  .particle-globe {
+    isolation: isolate;
+  }
+
+  .particle-globe__halo {
+    position: absolute;
+    inset: 5%;
+    z-index: -1;
+    border-radius: 50%;
+    background: radial-gradient(
+      circle,
+      rgba(21, 100, 58, 0.13) 0%,
+      rgba(21, 100, 58, 0.08) 48%,
+      transparent 72%
+    );
+    filter: blur(12px);
+    pointer-events: none;
+  }
+
+  .particle-globe__canvas {
+    touch-action: pan-y;
+    cursor: grab;
+    outline: none;
+  }
+
+  .particle-globe__canvas:active {
+    cursor: grabbing;
+  }
+
+  .particle-globe__canvas:focus-visible {
+    outline: 2px solid var(--sec);
+    outline-offset: -8px;
+    border-radius: 50%;
+  }
+</style>

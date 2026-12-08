@@ -11,6 +11,7 @@ links.
 - Accessible desktop cursor interaction, disabled for touch and reduced-motion preferences
 - Profile, skills, work experience, projects, education, certifications, and contact sections
 - GitHub profile and email contact links
+- Interactive particle globe with pointer and touch rotation
 
 ## Tech stack
 
@@ -52,4 +53,6 @@ This portfolio is based on the DarkMinimal template. The original design and
 code are credited to [Andres Hernandez](https://github.com/Gothsec), and the
 template is distributed by [ThemeWagon](https://themewagon.com) under the MIT
 License. See [`dark-minimal-v1.0.0/LICENSE`](./dark-minimal-v1.0.0/LICENSE).
+The globe land mask is derived from the public-domain
+[Natural Earth](https://www.naturalearthdata.com/) 1:110m land dataset.
 # portfolio-website

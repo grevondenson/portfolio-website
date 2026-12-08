@@ -5,6 +5,7 @@ interface Props {
 
 const { title } = Astro.props;
 const baseUrl = import.meta.env.BASE_URL;
+const assetUrl = (path: string) => `${baseUrl.replace(/\/$/, "")}/${path}`;
 const profileImage = "https://avatars.githubusercontent.com/u/147991090?v=4";
 const personSchema = {
   "@context": "https://schema.org",
@@ -35,11 +36,11 @@ const personSchema = {
       content="Portfolio of Ayilo Elvis Esakho, a software engineer and AI systems specialist based in Nairobi, Kenya."
     />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" type="image/png" href={`${baseUrl}/favicon.png`} />
+    <link rel="icon" type="image/png" href={assetUrl("favicon.png")} />
 
     <link
       rel="preload"
-      href={`${baseUrl}/fonts/montserrat-latin-wght-normal.woff2`}
+      href={assetUrl("fonts/montserrat-latin-wght-normal.woff2")}
       as="font"
       type="font/woff2"
       crossorigin="anonymous"
@@ -55,13 +56,12 @@ const personSchema = {
     />
     <meta property="og:image" content={profileImage} />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:site_name"
-      content="Ayilo Elvis Esakho"
-    />
+    <meta property="og:site_name" content="Ayilo Elvis Esakho" />
 
-    <script type="application/ld+json" set:html={JSON.stringify(personSchema)}
-    ></script>
+    <script
+      type="application/ld+json"
+      set:html={JSON.stringify(personSchema)}
+    />
   </head>
   <body class="bg-[--background] sm:px-28 lg:px-20 px-9">
     <slot />
